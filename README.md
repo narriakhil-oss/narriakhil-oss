@@ -77,8 +77,6 @@ https://virtual-queue-zqfr.onrender.com/
 
 A real-time Indian stock market dashboard and market intelligence platform providing NSE & BSE market data, stock trends and an AI-powered market assistant.
 
-Features include live market data through Yahoo Finance, market indices, top gainers and losers, stock analysis, historical performance summaries and an interactive AI chatbot.
-
 **Tech Stack**
 
 `Next.js` `Python` `PostgreSQL` `Redis` `Gemini AI` `Yahoo Finance`
@@ -111,8 +109,6 @@ The application uses AI concepts and computer vision to identify familiar faces 
 ### ✈️ Triply
 
 A full-stack AI travel planner that generates personalized itineraries based on destination, travel dates, budget, number of travelers, interests and travel style.
-
-Features include personalized itinerary generation, budget optimization, saving trips, day regeneration and secure public trip sharing.
 
 **Tech Stack**
 
