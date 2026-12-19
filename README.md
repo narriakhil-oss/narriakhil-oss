@@ -108,23 +108,23 @@ The application uses AI concepts and computer vision to identify familiar faces 
 
 <td width="50%">
 
-### 🛒 Kirana Store
+### ✈️ Triply
 
-A mobile-first digital shopping platform designed for local grocery stores with real-time product and inventory management.
+A full-stack AI travel planner that generates personalized itineraries based on destination, travel dates, budget, number of travelers, interests and travel style.
+
+Features include personalized itinerary generation, budget optimization, saving trips, day regeneration and secure public trip sharing.
 
 **Tech Stack**
 
-`Next.js` `Supabase` `PostgreSQL`
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Auth.js` `Prisma` `PostgreSQL` `Gemini AI`
 
 🌐 **Live Demo:**  
-https://kiranaflow.vercel.app/
+https://triply-flax.vercel.app/
 
 </td>
 
 </tr>
 </table>
-
----
 
 # 📊 GitHub Stats
 
