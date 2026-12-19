@@ -1,41 +1,159 @@
-Narri Akhil — Full-stack developer building AI-powered products
+<!-- HEADER -->
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=220&section=header&text=NARRI%20AKHIL&fontSize=60&fontColor=ffffff&font=Montserrat&animation=fadeIn&fontAlignY=35" width="100%"/>
 
+<h3 align="center">
+  💻 B.Tech CSE Student &nbsp;|&nbsp; 🚀 Full-Stack Developer &nbsp;|&nbsp; 🧠 Problem Solver
+</h3>
 
-LinkedIn Email LeetCode
+<p align="center">
+  <i>Building real-world projects, learning every day, and turning ideas into code.</i>
+</p>
 
+---
 
+## 👨‍💻 About Me
 
+- 🎓 B.Tech Computer Science Engineering student
+- 💻 Interested in **Full-Stack Development**
+- 🚀 I enjoy building applications that solve real-world problems
+- 🧩 Currently improving my **Data Structures & Algorithms**
+- 🌱 Exploring modern web technologies, backend systems and AI
+- ⚡ Always learning, building and experimenting
 
-<sub>I build full-stack products end to end: a Next.js frontend, a typed API, a real database, and AI where it genuinely helps.</sub>
+---
 
+## 🛠️ Tech Stack
 
+### 💻 Languages
 
-300+ LeetCode problems · 4 live projects · 4 certifications · 2 hackathon and ideathon events
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript" />
+</p>
 
+### 🌐 Frontend
 
-Selected work
-<p align="center"><sub>Four live projects, ranked by technical depth and product potential. Click a card to open the live demo.</sub></p> <table> <tr> <td width="50%" valign="top"> <a href="https://frontend-mauve-nu-92.vercel.app/"><img src="assets/card-1-bharatmarkets.svg" alt="BharatMarkets" width="100%"/></a> <p align="center"><a href="https://frontend-mauve-nu-92.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/narriakhil-oss/BharatMarkets"><b>Source code</b></a></p> </td> <td width="50%" valign="top"> <a href="https://triply-flax.vercel.app/"><img src="assets/card-2-triply.svg" alt="Triply" width="100%"/></a> <p align="center"><a href="https://triply-flax.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/narriakhil-oss/Triply"><b>Source code</b></a></p> </td> </tr> <tr> <td width="50%" valign="top"> <a href="https://virtual-queue-zqfr.onrender.com/"><img src="assets/card-3-virtual-queue.svg" alt="Virtual Queue" width="100%"/></a> <p align="center"><a href="https://virtual-queue-zqfr.onrender.com/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/narriakhil-oss/Virtual-queue"><b>Source code</b></a></p> </td> <td width="50%" valign="top"> <a href="https://kiranaflow.vercel.app/"><img src="assets/card-4-kiranaflow.svg" alt="KiranaFlow" width="100%"/></a> <p align="center"><a href="https://kiranaflow.vercel.app/"><b>Live demo</b></a></p> </td> </tr> <tr> <td colspan="2" valign="top"> <img src="assets/card-memora.svg" alt="Memora — hackathon project for dementia patients" width="100%"/> </td> </tr> </table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
 
-Tech stack
+### ⚙️ Backend & Database
 
-Languages, frontend, backend and data, tools and cloud
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgresql" />
+</p>
 
+### 🔧 Tools & Platforms
 
-Credentials
-Certification	Issuer	Date
-AWS Cloud Practitioner Essentials	AWS Training	Nov 2026
-Relational Database	freeCodeCamp	Mar 2026
-CS50x: Introduction to Computer Science	Harvard (edX)	Dec 2025
-Programming with Python 3.X	Simplilearn SkillUp	Nov 2025
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render" />
+</p>
 
-<sub>Also: Sankalp Summit 2026 (2-day hackathon) and a college-level Ideathon.</sub>
+---
 
+# 🚀 Featured Projects
 
-Currently
+<table>
+<tr>
 
-Sharpening data structures & algorithms · going deeper on backend and database systems · building AI-powered applications
+<td width="50%">
 
+### 🎟️ Virtual Queue
 
+A web-based virtual queue management system designed to reduce physical waiting lines and improve service efficiency.
 
-Let's build something great.
+**Tech Stack**
+
+`Next.js` `TypeScript` `Supabase` `PostgreSQL`
+
+🌐 **Live Demo:**  
+https://virtual-queue-zqfr.onrender.com/
+
+</td>
+
+<td width="50%">
+
+### 📈 BharatMarkets
+
+A real-time Indian stock market dashboard and market intelligence platform providing NSE & BSE market data, stock trends and an AI-powered market assistant.
+
+Features include live market data through Yahoo Finance, market indices, top gainers and losers, stock analysis, historical performance summaries and an interactive AI chatbot.
+
+**Tech Stack**
+
+`Next.js` `Python` `PostgreSQL` `Redis` `Gemini AI` `Yahoo Finance`
+
+🌐 **Live Demo:**  
+https://frontend-mauve-nu-92.vercel.app/
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+### 🧠 Memora
+
+A hackathon project focused on helping dementia patients recognize familiar people and access memory-related information.
+
+The application uses AI concepts and computer vision to identify familiar faces and provide memory-related information through an intuitive interface.
+
+**Tech Stack**
+
+`Web Development` `AI Concepts` `Computer Vision`
+
+</td>
+
+<td width="50%">
+
+### 🛒 Kirana Store
+
+A mobile-first digital shopping platform designed for local grocery stores with real-time product and inventory management.
+
+**Tech Stack**
+
+`Next.js` `Supabase` `PostgreSQL`
+
+🌐 **Live Demo:**  
+https://kiranaflow.vercel.app/
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=narriakhil-oss&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=narriakhil-oss&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=narriakhil-oss&theme=tokyonight&hide_border=true&border_radius=15" />
+</p>
+
+---
+
+# 🧠 Currently Learning
+
+```text
+Data Structures & Algorithms
+        ↓
+Problem Solving
+        ↓
+Advanced Web Development
+        ↓
+Backend & Database Systems
+        ↓
+AI-Powered Applications
+        ↓
+Building Real-World Projects 🚀
